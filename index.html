@@ -686,7 +686,7 @@
         <button class="btn-top" id="btnClosePlayers">✕</button>
       </div>
       <div class="modal-body">
-        <label class="field-label">Namen der Mitspieler (1 bis 4):</label>
+        <label class="field-label">Namen der Mitspieler (1 bis 8):</label>
         <div id="playerInputs"></div>
         <div style="display:flex; gap:8px; margin-bottom:10px;">
           <button class="btn-small" id="btnAddPlayer">+ Spieler dazu</button>
@@ -1511,7 +1511,7 @@
     }
 
     document.getElementById("btnAddPlayer").addEventListener("click", () => {
-      if (tempNames.length < 4) { tempNames.push("Spieler " + (tempNames.length + 1)); renderPlayerInputs(); }
+      if (tempNames.length < 8) { tempNames.push("Spieler " + (tempNames.length + 1)); renderPlayerInputs(); }
     });
     document.getElementById("btnRemovePlayer").addEventListener("click", () => {
       if (tempNames.length > 1) { tempNames.pop(); renderPlayerInputs(); }
